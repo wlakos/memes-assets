@@ -186,6 +186,52 @@ The MEMEX ecosystem completely unifies all stages:
 
 The entire chain of processes is fully trackable via public blockchain explorers (such as Solscan), guaranteeing investors 100% transparency, autonomous execution of programmatic commitments, and absolute protection from human error.</p>
 
+ <p><span class="spec-label">Smart Contract Address (Mint Address):</span></p>
+<div class="copy-container">
+    <span class="address-box" id="mintAddress">FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs</span>
+    <button type="button" class="btn-copy" onclick="copyMintAddress(this)">Copy</button>
+</div>
+
+<script>
+    function copyMintAddress(btn) {
+        const el = document.getElementById('mintAddress');
+        if (!el) return;
+        const text = el.textContent.trim();
+
+        function done() {
+            if (!btn) return;
+            if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+            btn.textContent = 'Copied';
+            clearTimeout(btn._copyTimer);
+            btn._copyTimer = setTimeout(function () {
+                btn.textContent = btn.dataset.label;
+            }, 1800);
+        }
+
+        function fallback() {
+            const area = document.createElement('textarea');
+            area.value = text;
+            area.setAttribute('readonly', '');
+            area.style.position = 'fixed';
+            area.style.opacity = '0';
+            document.body.appendChild(area);
+            area.select();
+            try {
+                document.execCommand('copy');
+                done();
+            } finally {
+                document.body.removeChild(area);
+            }
+        }
+
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+            fallback();
+        }
+    }
+</script>
+    
     <div class="links-block">
         <a href="https://dexscreener.com/solana/3t5wyfwbwsudqpv1h1qn7cv87aes3ej3qpzqrnjjstmy" target="_self">📈 Live Trading Pool</a>
         <a href="https://wlakos.github.io/memes-assets/index-en.html" target="_self">📄 Project Whitepaper</a>
