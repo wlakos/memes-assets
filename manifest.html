@@ -187,6 +187,45 @@ DApp (Decentralized Application) — это визуальная веб-обол
     <button type="button" class="btn-copy" onclick="copyMintAddress(this)">Скопировать</button>
 </div>
 
+<script>
+    function copyMintAddress(btn) {
+        const el = document.getElementById('mintAddress');
+        if (!el) return;
+        const text = el.textContent.trim();
+
+        function done() {
+            if (!btn) return;
+            const prev = btn.textContent;
+            btn.textContent = 'Скопировано';
+            setTimeout(function () {
+                btn.textContent = prev;
+            }, 1800);
+        }
+
+        function fallback() {
+            const area = document.createElement('textarea');
+            area.value = text;
+            area.setAttribute('readonly', '');
+            area.style.position = 'fixed';
+            area.style.opacity = '0';
+            document.body.appendChild(area);
+            area.select();
+            try {
+                document.execCommand('copy');
+                done();
+            } finally {
+                document.body.removeChild(area);
+            }
+        }
+
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+            fallback();
+        }
+    }
+</script>
+
     <div class="links-block">
         <a href="https://dexscreener.com/solana/3t5wyfwbwsudqpv1h1qn7cv87aes3ej3qpzqrnjjstmy" target="_self">📈 Live Trading Pool</a>
         <a href="https://wlakos.github.io/memes-assets/index.html" target="_self">📄 Project Whitepaper</a>
