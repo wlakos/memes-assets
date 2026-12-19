@@ -6,11 +6,15 @@
   "external_url": "https://app.memex.gg/markets",
   "attributes": [
     { "trait_type": "Category", "value": "Perpetual Futures DEX" },
-    { "trait_type": "Network", "value": "Solana Mainnet" }
+    { "trait_type": "Network", "value": "Solana Mainnet" },
+    { "trait_type": "Official Swap Hub", "value": "https://wlakos.github.io/memex-exchange" }
   ],
   "extensions": {
     "website": "https://app.memex.gg/markets",
     "twitter": "https://x.com/wlakos_official",
+    "swap": "https://wlakos.github.io/memex-exchange",
+    "telegram": "https://t.me/memex_defi_protocol",
+    "github": "https://github.com/wlakos/wlakos/blob/main/README.md",
     "documentation": "https://docs.memex.gg/",
     "tgbot": "https://t.me/MemexCryptoBot"
   },
