@@ -19,21 +19,25 @@ FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs
 
 # Official Brand Verification: ΜΣΜΣΧ DeFi Protocol ($MEMEX Token, Swap Hub & Custom Geometric Logo)
 
-### **Brand & Ecosystem Name:**
+### **Brand & Project Name:**
 **ΜΣΜΣΧ DeFi Protocol** (Solana Ecosystem)
 
 ### **Founder, Lead Architect & Copyright Holder:**
 **Vladislav Mironenko** (`wlakos`)
 
 ### **Official Channels & Profiles:**
-* **GitHub Developer Profile:** https://github.com/wlakos
-* **Official X (Twitter):** https://x.com/wlakos_official
+* **GitHub Account:** https://github.com/wlakos
+* **Developer X (Twitter) Account:** https://x.com/wlakos_official
 
 ---
 
 ### **1. Official Solana Token Verification ($MEMEX):**
 * **Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
 * **Declaration:** I publicly confirm that this GitHub account (**wlakos**) is officially associated with and maintains the **MEMEX ($MEMEX)** Solana token contract: `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`.
+
+### Statement:
+I publicly declare that this GitHub account (wlakos) is officially associated with and maintains the MEMEX ($MEMEX) Solana token contract:
+FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs
 
 ---
 
