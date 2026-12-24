@@ -32,5 +32,5 @@ I publicly declare that this GitHub account (**wlakos**) is officially associate
 
 ![ΜΣΜΣΧ DeFi Protocol Official Logo](./memex-logo-banner.svg)
 
-* **Full Copyright Document:** [View Official Brand & Logo Copyright (`brand-copyright.md`)](https://github.com/wlakos/memes-assets)
+* **Full Copyright Document:** [View Official Brand & Logo Copyright (`brand-copyright.md`)](https://github.com/wlakos/memes-assets/blob/main/brand-copyright.md)
 * **Intellectual Property Notice:** **Copyright © 2026 Vladislav Mironenko (ΜΣΜΣΧ DeFi Protocol). All Rights Reserved.** An exact geometric logo like this — uniting **Μ + Σ + Μ + Σ + Χ** into a single continuous neon line (`memex-logo-banner.svg`) — does not exist anywhere else, as it is my original custom geometry engineered specifically for the **ΜΣΜΣΧ DeFi Protocol**. Unauthorized reproduction or commercial use without explicit written permission from the author is strictly prohibited.
