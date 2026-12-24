@@ -33,7 +33,7 @@ FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs
 
 ### **1. Official Solana Token Verification ($MEMEX):**
 
-**Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
+* **Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
   
 ### Statement:
 I publicly declare that this GitHub account (**wlakos**) is officially associated with and maintains the MEMEX ($MEMEX) Solana token contract:
