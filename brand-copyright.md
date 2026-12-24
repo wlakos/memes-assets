@@ -1,4 +1,4 @@
-Official ΜΣΜΣΧ DeFi Protocol Brand & Geometric Logo Copyright
+Official ΜΣΜΣΧ DeFi Protocol — Brand & Geometric Logo Copyright
 
 
 Project Name:
