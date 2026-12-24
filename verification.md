@@ -26,8 +26,8 @@ FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs
 **Vladislav Mironenko** (`wlakos`)
 
 ### **Official Channels & Profiles:**
-* **GitHub Developer Profile:** https://github.com
-* **Official X (Twitter):** https://x.com
+* **GitHub Developer Profile:** https://github.com/wlakos
+* **Official X (Twitter):** https://x.com/wlakos_official
 
 ---
 
@@ -38,8 +38,8 @@ FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs
 ---
 
 ### **2. Official Swap Hub & Multi-Chain Aggregator Verification:**
-* **Official Platform URL:** https://github.io
-* **Declaration:** I publicly confirm that I am the original creator, architect, and sole developer of the **ΜΣΜΣΧ Official Swap Hub** interface, visual design, and multi-chain routing architecture hosted at [wlakos.github.io/memex-exchange](https://github.io). Unauthorized copying or cloning of this platform's interface and structure is strictly prohibited.
+* **Official Platform URL:** https://wlakos.github.io/memex-exchange
+* **Declaration:** I publicly confirm that I am the original creator, architect, and sole developer of the **ΜΣΜΣΧ Official Swap Hub** interface, visual design, and multi-chain routing architecture hosted at [wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange). Unauthorized copying or cloning of this platform's interface and structure is strictly prohibited.
 
 ---
 
