@@ -1,0 +1,35 @@
+# Official ΜΣΜΣΧ Swap Hub — Architecture & Intellectual Property Copyright
+
+![ΜΣΜΣΧ Official Swap Hub Dispatch Console](./memex-swaphub-card.svg)
+
+---
+
+### **Platform Name:**
+**ΜΣΜΣΧ Official Swap Hub** (Non-Custodial Multi-Chain Routing Dispatch Console)
+
+### **Official Live Platform URL:**
+https://github.io
+
+### **Author, System Architect & Copyright Holder:**
+**Vladislav Mironenko** (`wlakos`)
+
+### **Official Ecosystem Links:**
+* **GitHub Infrastructure Repository:** https://github.com
+* **Official Brand & Token Verification:** https://github.com
+* **Official Logo Copyright Declaration:** https://github.com
+* **Official X (Twitter):** https://x.com
+* **Official Telegram Channel:** https://t.me
+
+---
+
+### **Declaration of Authorship, System Architecture & Copyright Notice:**
+
+**Copyright © 2026 Vladislav Mironenko (ΜΣΜΣΧ DeFi Protocol). All Rights Reserved.**
+
+I publicly declare that I am the **original creator, system architect, and sole copyright holder** of the **ΜΣΜΣΧ Official Swap Hub** (`wlakos.github.io/memex-exchange`) and its visual presentation (`memex-swaphub-card.svg`).
+
+#### **Architectural Definition (Non-Custodial Dispatch Console):**
+The **ΜΣΜΣΧ Official Swap Hub** is engineered as a **unified non-custodial routing dispatch console** (*диспетчерский пульт маршрутизации ликвидности*). Rather than holding user custody or acting as a centralized intermediary, this platform aggregates and dispatches user transactions directly across decentralized liquidity pools (such as Orca and Raydium on Solana), cross-chain bridges, and multi-chain swap aggregators within a single streamlined interface.
+
+#### **Intellectual Property Protection:**
+The proprietary UI/UX layout, visual styling, routing dispatch architecture, and source code of **ΜΣΜΣΧ Official Swap Hub** are original works created specifically for the **ΜΣΜΣΧ DeFi Protocol**. Unauthorized copying, cloning, scraping, or commercial reproduction of this platform's interface, visual card, or architectural structure without explicit written permission from the author is **strictly prohibited**.
