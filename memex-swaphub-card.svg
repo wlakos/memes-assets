@@ -1,0 +1,63 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <radialGradient id="hubBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#133163"/>
+      <stop offset="62%" stop-color="#071530"/>
+      <stop offset="100%" stop-color="#030814"/>
+    </radialGradient>
+    <linearGradient id="masterFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7FEE7"/>
+      <stop offset="35%" stop-color="#C7F284"/>
+      <stop offset="70%" stop-color="#00FF88"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="hubNeon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="640" rx="32" fill="url(#hubBg)"/>
+  <rect x="22" y="22" width="1156" height="596" rx="22" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.28"/>
+  <path d="M22 68 V44 A22 22 0 0 1 44 22 H68 M1132 22 H1156 A22 22 0 0 1 1178 44 V68 M1178 572 V596 A22 22 0 0 1 1156 618 H1132 M68 618 H44 A22 22 0 0 1 22 596 V572" fill="none" stroke="#C7F284" stroke-width="3.5" opacity="0.75"/>
+
+  <!-- Ваша первая эталонная змейка ΜΣΜΣΧ -->
+  <g transform="translate(310, 30) scale(0.8)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#020612" stroke-width="15" opacity="0.65" d="M 74 214 V 90 L 136 152 L 198 90 H 298 M 198 90 L 250 152 L 198 214 H 298 M 298 90 L 360 152 L 422 90 H 522 M 422 90 L 474 152 L 422 214 H 522 M 522 214 L 646 90 M 522 90 L 646 214"/>
+    <path stroke="url(#masterFlow)" stroke-width="11" filter="url(#hubNeon)" d="M 74 210 V 86 L 136 148 L 198 86 H 298 M 198 86 L 250 148 L 198 210 H 298 M 298 86 L 360 148 L 422 86 H 522 M 422 86 L 474 148 L 422 210 H 522 M 522 210 L 646 86 M 522 86 L 646 210"/>
+  </g>
+
+  <text x="600" y="252" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800" letter-spacing="8" text-anchor="middle">OFFICIAL SWAP HUB</text>
+  <text x="600" y="284" fill="#00FF88" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="middle">NON-CUSTODIAL ROUTING DISPATCH CONSOLE</text>
+
+  <g stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.45" fill="none">
+    <path d="M600 302 V345"/>
+    <path d="M170 345 H1030"/>
+    <path d="M170 345 V375 M385 345 V375 M600 345 V375 M815 345 V375 M1030 345 V375"/>
+  </g>
+
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="85" y="375" width="170" height="42" rx="10" fill="#040B1A" stroke="#00FF88" stroke-width="1.5"/>
+    <text x="170" y="401" fill="#00FF88">ORCA • SOLANA</text>
+
+    <rect x="300" y="375" width="170" height="42" rx="10" fill="#040B1A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="385" y="401" fill="#FFFFFF">RAYDIUM • OKX</text>
+
+    <rect x="515" y="375" width="170" height="42" rx="10" fill="#040B1A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="600" y="401" fill="#FFFFFF">SUSHI • EDGEX</text>
+
+    <rect x="730" y="375" width="170" height="42" rx="10" fill="#040B1A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="815" y="401" fill="#FFFFFF">ASTER • SWAPZONE</text>
+
+    <rect x="945" y="375" width="170" height="42" rx="10" fill="#040B1A" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="1030" y="401" fill="#FFFFFF">269+ CHAINS • FIAT</text>
+  </g>
+
+  <rect x="290" y="458" width="620" height="56" rx="14" fill="#040B1A" stroke="#C7F284" stroke-width="1.8"/>
+  <text x="600" y="493" fill="#C7F284" font-family="monospace, sans-serif" font-size="22" font-weight="700" letter-spacing="1" text-anchor="middle">wlakos.github.io/memex-exchange</text>
+
+  <text x="600" y="575" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" letter-spacing="3" text-anchor="middle">© 2026 VLADISLAV MIRONENKO (&#924;&#931;&#924;&#931;&#935; DEFI PROTOCOL) • ALL RIGHTS RESERVED</text>
+</svg>
