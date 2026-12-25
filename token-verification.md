@@ -21,7 +21,7 @@
 * **Freeze Authority:** Revoked (Disabled — wallets cannot be frozen or blacklisted)
 * **Honeypot Risk:** None (0% — Verified safe, no hidden transfer restrictions or malicious traps)
 * **Trading Status:** Unrestricted Open Trading (100% freely tradable — unrestricted buys & sells, 0% buy/sell tax)
-* **Supply Distribution:** 99.33%+ deployed directly in the decentralized liquidity pool **MEMEX / SOL** on [Orca Pool]  (https://www.orca.so/tradetokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs); developer wallet holds zero team token allocation.
+* **Supply Distribution:** 99.33%+ deployed directly in the decentralized liquidity pool **MEMEX / SOL** on [Orca Pool](https://www.orca.so/tradetokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs); developer wallet holds zero team token allocation.
 * **Official Liquidity Pool (Orca / Dexscreener):** https://dexscreener.com
 
 ---
