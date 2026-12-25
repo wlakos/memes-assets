@@ -10,6 +10,7 @@
 * **GitHub Account:** https://github.com/wlakos
 * **Developer X (Twitter) Account:** https://x.com/wlakos_official
 * **Telegram Account:** https://t.me/memex_defi_protocol
+* **Token Verification:** https://github.com/wlakos/memes-assets/blob/main/token-verification.md
 
 ---
 
