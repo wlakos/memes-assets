@@ -22,7 +22,7 @@
 * **Honeypot Risk:** None (0% — Verified safe, no hidden transfer restrictions or malicious traps)
 * **Trading Status:** Unrestricted Open Trading (100% freely tradable — unrestricted buys & sells, 0% buy/sell tax)
 * **Supply Distribution:** 99.33%+ deployed directly in the decentralized liquidity pool **MEMEX / SOL** on [Orca](https://www.orca.so/tradetokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs); developer wallet holds zero team token allocation.
-* **Official Liquidity Pool (Orca / Dexscreener / Geckoterminal):** [Orca Pool (https://www.orca.so/tradetokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs)[Dexscreener Pool](https://dexscreener.com/solana/51ba6rrkicagrzyahvgsvzq67oy3cfr6gzmr4yslnkcj) [Geckoterminal Pool](https://www.geckoterminal.com/ru/solana/pools/51Ba6RRKiCaGrZyaHvgSVZQ67oY3CfR6gzmr4YSLnKCj)
+* **Official Liquidity Pool (Orca / Dexscreener / Geckoterminal):** [Orca Pool] (https://www.orca.so/tradetokenIn=So11111111111111111111111111111111111111112&tokenOut=FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) [Dexscreener Pool](https://dexscreener.com/solana/51ba6rrkicagrzyahvgsvzq67oy3cfr6gzmr4yslnkcj) [Geckoterminal Pool](https://www.geckoterminal.com/ru/solana/pools/51Ba6RRKiCaGrZyaHvgSVZQ67oY3CfR6gzmr4YSLnKCj)
 
 
 ---
