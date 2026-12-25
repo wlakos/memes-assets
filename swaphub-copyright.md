@@ -1,6 +1,6 @@
 # Official ΜΣΜΣΧ Swap Hub — Architecture & Intellectual Property Copyright
 
-![ΜΣΜΣΧ Official Swap Hub Dispatch Console](./memex-swaphub-card.svg)
+![ΜΣΜΣΧ Official Swap Hub Dispatch Console](memex-swaphub-ui.png)
 
 ---
 
