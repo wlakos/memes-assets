@@ -25,7 +25,7 @@ https://x.com/wlakos_official
 
 **Copyright © 2026 Vladislav Mironenko (ΜΣΜΣΧ DeFi Protocol). All Rights Reserved.**
 
-I publicly declare that I am the **original creator and sole copyright holder** of the **ΜΣΜΣΧ** continuous-line geometric ligature logo and visual brand identity presented in this repository (`memex-logo-banner.svg`). ([memex-logo-banner.svg](./memex-logo-banner.svg)).
+I publicly declare that I am the **original creator and sole copyright holder** of the **ΜΣΜΣΧ** continuous-line geometric ligature logo and visual brand identity presented in this repository ([memex-logo-banner.svg](./memex-logo-banner.svg)).
 
 An exact geometric logo like this — uniting **Μ + Σ + Μ + Σ + Χ** into a single continuous neon line — does not exist anywhere else, as it is my **custom geometry** engineered specifically for our five letters and the **ΜΣΜΣΧ DeFi Protocol**.
 
