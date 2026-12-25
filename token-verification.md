@@ -1,6 +1,6 @@
 # Official Solana Token Verification: MEMEX ($MEMEX)
 
-![MEMEX Official Token Logo] (./MEMEX.png)
+![MEMEX Official Token Logo](./MEMEX.png)
 
 ---
 
