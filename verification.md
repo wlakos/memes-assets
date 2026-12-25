@@ -25,7 +25,7 @@ I publicly declare that this GitHub account (**wlakos**) is officially associate
 
 ### **2. Official Swap Hub & Multi-Chain Aggregator Verification:**
 * **Official Platform URL:** https://wlakos.github.io/memex-exchange
-* **Declaration:** I publicly confirm that I am the original creator, architect, and sole developer of the **ΜΣΜΣΧ Official Swap Hub** interface, visual design, and multi-chain routing architecture hosted at [wlakos.github.io/memex-exchange](https://wlakos.github.io/memex-exchange). Unauthorized copying or cloning of this platform's interface and structure is strictly prohibited.
+* **Declaration:** I publicly confirm that I am the original creator, architect, and sole developer of the **ΜΣΜΣΧ Official Swap Hub** interface, visual design, and multi-chain routing architecture hosted at [github.com/wlakos/memes-assets/blob/main/swaphub-copyright.md](https://github.com/wlakos/memes-assets/blob/main/swaphub-copyright.md). Unauthorized copying or cloning of this platform's interface and structure is strictly prohibited.
 
 ---
 
