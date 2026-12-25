@@ -26,7 +26,7 @@ https://wlakos.github.io/memex-exchange
 
 **Copyright © 2026 Vladislav Mironenko (ΜΣΜΣΧ DeFi Protocol). All Rights Reserved.**
 
-I publicly declare that I am the **original creator, system architect, and sole copyright holder** of the **ΜΣΜΣΧ Official Swap Hub** ([github.io/memex-exchange](https://github.io/memex-exchange)) and its visual presentation ([memex-swaphub-ui.png](./memex-swaphub-ui.png)).
+I publicly declare that I am the **original creator, system architect, and sole copyright holder** of the **ΜΣΜΣΧ Official Swap Hub** ([wlakos.github.io/memex-exchange](https://github.io/memex-exchange)) and its visual presentation ([memex-swaphub-ui.png](./memex-swaphub-ui.png)).
 
 The **ΜΣΜΣΧ Official Swap Hub** is engineered as a **unified non-custodial routing dispatch console**. Rather than holding user custody or acting as a centralized intermediary, this platform aggregates and directs users directly to decentralized liquidity pools (such as Orca and Raydium on Solana), cross-chain bridges, and multi-chain swap aggregators within a single streamlined interface.
 
