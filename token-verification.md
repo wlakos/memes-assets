@@ -41,7 +41,7 @@
 
 ### **Official Token Verification Statement:**
 
-I publicly declare that this GitHub account (**wlakos**) and its verified social profiles [@wlakos_official](https://x.com/wlakos_official) on X and `@memex_defi_protocol` on Telegram) are officially associated with and maintain the **MEMEX ($MEMEX)** Solana token contract: `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`.
+I publicly declare that this GitHub account (**wlakos**) and its verified social profiles ([@wlakos_official](https://x.com/wlakos_official) on X and [@memex_defi_protocol](https://t.me/memex_defi_protocol) on Telegram) are officially associated with and maintain the **MEMEX ($MEMEX)** Solana token contract: `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`.
 
 * **Master Brand & Ecosystem Verification:** [View Full Ecosystem Verification (`verification.md`)](./verification.md)
 * **Official Logo Copyright:** [View Brand & Geometric Logo Copyright (`brand-copyright.md`)](./brand-copyright.md)
