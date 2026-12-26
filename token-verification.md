@@ -5,7 +5,7 @@
 ---
 
 ### **Project & Ecosystem Name:**
-**ΜΣΜΣΧ DeFi Protocol** (Solana Ecosystem)
+[ΜΣΜΣΧ DeFi Protocol](https://github.com/wlakos/wlakos/blob/main/README.md) (Solana Ecosystem)
 
 ### **Token Details:**
 * **Token Name:** MEMEX
