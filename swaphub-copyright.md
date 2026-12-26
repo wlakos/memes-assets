@@ -11,7 +11,7 @@
 https://wlakos.github.io/memex-exchange
 
 ### **Author, System Architect & Copyright Holder:**
-**Vladislav Mironenko** (`wlakos`)
+**Vladislav Mironenko** ([**wlakos**](https://github.com/wlakos))
 
 ### **Official Ecosystem Links:**
 * **Official GitHub Repository:** https://github.com/wlakos/memes-assets
