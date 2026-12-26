@@ -16,7 +16,7 @@ https://github.com/wlakos/memes-assets
 ### **Official X (Twitter) Account:**
 https://x.com/wlakos_official
 
-### **Official Solana Token Address [(CA)](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs):**
+### **Official Solana Token Address (CA)(https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs):**
 `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
 
 ---
