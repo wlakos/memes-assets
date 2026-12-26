@@ -16,6 +16,8 @@
 
 ### **1. Official Solana Token Verification ($MEMEX):**
 
+![ΜΣΜΣΧ Token Official Logo](./MEMEX.png)
+
 * **Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
   
 ### Statement:
