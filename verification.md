@@ -4,7 +4,7 @@
 **ΜΣΜΣΧ DeFi Protocol** (Solana Ecosystem)
 
 ### **Founder, Lead Architect & Copyright Holder:**
-**Vladislav Mironenko** (`wlakos`)
+**Vladislav Mironenko** ([wlakos](https://github.com/wlakos))
 
 ### **Official Channels & Profiles:**
 * **GitHub Account:** https://github.com/wlakos
