@@ -11,7 +11,7 @@
 * **Token Name:** MEMEX
 * **Ticker / Symbol:** `$MEMEX`
 * **Blockchain Network:** Solana (SPL Token)
-* **Official Contract Address (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
+* **Official [Contract Address](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
 * **Total & Fixed Supply:** 300,000,000 MEMEX (100% Fair Launch)
 
 ---
