@@ -16,9 +16,10 @@
 
 ### **1. Official Solana Token Verification ($MEMEX):**
 
-![ΜΣΜΣΧ Token Official Logo](./MEMEX.png)(https://wlakos.github.io/memes-assets/memex-logo.svg)
+![ΜΣΜΣΧ Token Official Logo](./MEMEX.png)
 
 * **[Contract Address](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
+* **Full Copyright Document: View Official Tokeb Copyright (brand-copyright.md)**
   
 ### Statement:
 I publicly declare that this GitHub account ([**wlakos**](https://github.com/wlakos)) is officially associated with and maintains the MEMEX ($MEMEX) Solana token contract:
