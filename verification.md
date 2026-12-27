@@ -18,7 +18,7 @@
 
 ![ΜΣΜΣΧ Token Official Logo](./MEMEX.png)
 
-* **[Contract Address](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) (CA):** `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
+* [Contract Address](https://solscan.io/token/FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs) (CA): `FLCZBRXSHcaRExB9dFgPDyjJWM1Angbr6z8sCqRxZeXs`
 * **Full Copyright Document:** [View Official Token Copyright (`verification.md`)](https://github.com/wlakos/memes-assets/blob/main/token-verification.md)
   
 ### Statement:
