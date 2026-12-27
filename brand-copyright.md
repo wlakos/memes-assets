@@ -29,3 +29,5 @@ I publicly declare that I am the **original creator and sole copyright holder** 
 
 An exact geometric logo like this — uniting **Μ + Σ + Μ + Σ + Χ** into a single continuous neon line — does not exist anywhere else, as it is my **custom geometry** engineered specifically for our five letters and the [ΜΣΜΣΧ DeFi Protocol](https://github.com/wlakos/wlakos/blob/main/README.md).
 Unauthorized copying, reproduction, modification, or commercial use of this custom geometric design, vector source code, or brand assets without explicit written permission from the author is **strictly prohibited**.
+**Official Geometric Logo Copyright:** [View Full-Resolution Official Logo (3000×3000 SVG)](https://wlakos.github.io/memes-assets/memex-logo-banner.svg)
+
