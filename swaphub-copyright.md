@@ -33,4 +33,4 @@ The **ΜΣΜΣΧ Official Swap Hub** is engineered as a **unified non-custodial 
 #### **Intellectual Property Protection:**
 The proprietary UI/UX layout, visual styling, routing dispatch architecture, and source code of [ΜΣΜΣΧ Official Swap Hub](https://wlakos.github.io/memex-exchange) are original works created specifically for the [ΜΣΜΣΧ DeFi Protocol](https://github.com/wlakos/wlakos/blob/main/README.md). Unauthorized copying, cloning, scraping, or commercial reproduction of this platform's interface, visual card, or architectural structure without explicit written permission from the author is **strictly prohibited**.
 
-**Official Swap Hub Logo Copyright:** [View Full-Resolution Official Logo (1889×896 SVG)](https://wlakos.github.io/memes-assets/memex-swaphub-ui.png)
+**Official Swap Hub Logo Copyright:** [View Official Swap Hub Interface Capture (1200×3840 PNG)](https://wlakos.github.io/memes-assets/memex-swaphub-ui.png)
