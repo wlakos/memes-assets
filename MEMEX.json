@@ -13,13 +13,12 @@
     "website": "https://app.memex.gg/markets",
     "twitter": "https://x.com/wlakos_official",
     "swap": "https://wlakos.github.io/memex-exchange",
-    "telegram": "https://t.me/memex_defi_protocol",
     "github": "https://github.com/wlakos/wlakos/blob/main/README.md",
     "source_code": "https://github.com/wlakos/wlakos/blob/main/README.md",
     "whitepaper": "https://wlakos.github.io/memes-assets/index-en.html",
     "documentation": "https://docs.memex.gg",
     "blog": "https://www.binance.com/ru-UA/square/profile/wlakos",
-    "tgbot": "https://t.me/MemexCryptoBot"
+    "telegram": "https://t.me/memex_defi_protocol"
   },
   "properties": {
     "category": "image",
