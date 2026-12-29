@@ -34,7 +34,6 @@
 * **GitHub Account:** https://github.com/wlakos
 * **Developer X (Twitter) Account:** https://x.com/wlakos_official
 * **Official Telegram Channel:** https://t.me/memex_defi_protocol
-* **Official Trading Terminal:** https://memex.gg
 * **Official Swap Hub:** https://wlakos.github.io/memex-exchange
 
 ---
