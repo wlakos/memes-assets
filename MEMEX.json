@@ -1,22 +1,22 @@
 {
   "name": "MEMEX",
   "symbol": "MEMEX",
-  "description": "MEMEX is a DeFi protocol on Solana and a next-generation DEX for perpetual futures, enabling trading of memes, crypto, and RWA (self-custody). 50% of the platform revenue is programmed by a smart contract for the automated buyback of its token until the price reaches $10",
+  "description": "$MEMEX is the native token of the DeFi protocol on Solana. All tokens are in the liquidity pool. 50% of the platform revenue is programmed by a smart contract for the automated buyback of its token until the price reaches $10",
   "image": "https://wlakos.github.io/memes-assets/MEMEX.png",
-  "external_url": "https://app.memex.gg/markets",
+  "external_url": "https://wlakos.github.io/memex-exchange",
   "attributes": [
-    { "trait_type": "Category", "value": "Perpetual Futures DEX" },
+    { "trait_type": "Category", "value": "DeFi Protocol & Multi-Chain Swap Hub" },
     { "trait_type": "Network", "value": "Solana Mainnet" },
     { "trait_type": "Official Swap Hub", "value": "https://wlakos.github.io/memex-exchange" }
   ],
   "extensions": {
-    "website": "https://app.memex.gg/markets",
+    "website": "https://wlakos.github.io/memex-exchange",
     "twitter": "https://x.com/wlakos_official",
     "swap": "https://wlakos.github.io/memex-exchange",
     "github": "https://github.com/wlakos/wlakos/blob/main/README.md",
     "source_code": "https://github.com/wlakos/wlakos/blob/main/README.md",
     "whitepaper": "https://wlakos.github.io/memes-assets/index-en.html",
-    "documentation": "https://docs.memex.gg",
+    "documentation": "https://wlakos.github.io/memes-assets/manifest-en.html",
     "blog": "https://www.binance.com/ru-UA/square/profile/wlakos",
     "telegram": "https://t.me/memex_defi_protocol"
   },
