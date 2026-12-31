@@ -5,7 +5,7 @@
 ---
 
 ### **Platform Name:**
-**ΜΣΜΣΧ Official Swap Hub** (Non-Custodial Multi-Chain Routing Dispatch Console)
+**ΜΣΜΣΧ Official Swap Hub** (Next-Generation Decentralized Dispatch Hub & Non-Custodial Routing Console)
 
 ### **Official Live Platform URL:**
 https://wlakos.github.io/memex-exchange
